@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Form Example</title>
+  </head>
+  <body>
+    <h2>Contact Form</h2>
+
+    <form action="/submit" method="POST">
+      <label for="name">Name</label><br />
+      <input type="text" id="name" name="name" placeholder="enter your name" />
+      <br />
+
+      <label for="email">Email</label><br />
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="enter your email"
+      />
+      <br />
+
+      <label for="password">password</label><br />
+      <input type="password" id="password" name="password" />
+      <br />
+
+      <label for="phone">Phone</label><br/>
+      <input
+        type="phone"
+        id="phone"
+        name="phone"
+        placeholder="enter your phone"
+      />
+      <br />
+
+      <label>Gender</label><br/>
+      <!-- <input type="radio" id="male" name="male" value="MALE"> -->
+      <label for="Male">Male</label>
+      <input type="radio" id="male" name="male" value="MALE">
+     
+      <input type="radio" id="female" name="female" value="FEMALE">
+      <label for="female">Female</label><br/>
+
+      <label for="message">Message</label><br />
+      <input
+        type="text"
+        id="message"
+        name="message"
+        placeholder="enter your message"
+      />
+      <br /><br />
+
+      <label for="subject">Subject</label><br />
+      <select name="subject" id="subject">
+        <option value="subject1">Subject 1</option>
+        <option value="subject2">Subject 2</option>
+        <option value="subject3">Subject 3</option>
+      </select>
+      <br /><br />
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>
